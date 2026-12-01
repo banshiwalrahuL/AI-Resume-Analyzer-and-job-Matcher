@@ -1,0 +1,10 @@
+{
+  "description": "Helps job seekers analyze resumes, uncover skill gaps, find matched opportunities, and plan a smarter path toward their career goals.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

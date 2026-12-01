@@ -1,0 +1,21 @@
+export const paths = {
+  landing: '/',
+  login: '/login',
+  register: '/register',
+  forgotPassword: '/forgot-password',
+  resetPassword: '/reset-password',
+  dashboard: '/dashboard',
+  resumeAnalyzer: '/resume-analyzer',
+  resumeDetails: (id = ':resumeId') => `/resume-analyzer/${id}`,
+  resumeResults: (id = ':resumeId') => `/resume-analyzer/${id}/results`,
+  jobMatcher: '/job-matcher',
+  jobDetails: (id = ':jobId') => `/job-matcher/${id}`,
+  skillGap: '/skill-gap',
+  resumeImprovement: '/resume-improvement',
+  careerRecommendations: '/career-recommendations',
+  applicationTracker: '/application-tracker',
+  profile: '/profile',
+  settings: '/settings',
+  /** Dev-only component showcase; not registered in production builds. */
+  designSystem: '/design-system',
+} as const
